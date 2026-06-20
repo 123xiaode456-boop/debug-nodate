@@ -3,7 +3,7 @@
   "version": "2.2.0",
   "repository": {
     "type": "git",
-    "url": "git://github.com/richinfante/debug-nodate.git"
+    "url": "git+https://github.com/richinfante/debug-nodate.git"
   },
   "description": "small debugging utility, forked from git://github.com/visionmedia/debug.git",
   "keywords": [
